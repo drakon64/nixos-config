@@ -1,3 +1,5 @@
+name: Build
+
 on:
   push:
     branches:
@@ -20,3 +22,16 @@ jobs:
         uses: DeterminateSystems/magic-nix-cache-action@v15
 
       - run: nix-build
+
+      - run: |
+          ISO_FILE=(result/iso/*.iso)
+          echo ISO_FILE=$ISO_FILE >> $GITHUB_ENV
+          echo ISO_NAME=$(echo "$ISO_FILE" | sed -e 's/result\/iso\///' -e 's/.iso$//') >> $GITHUB_ENV
+
+      - name: Upload a Build Artifact
+        uses: actions/upload-artifact@v7
+        with:
+          path: ${{ env.ISO_FILE }}
+          name: ${{ env.ISO_NAME }}
+          archive: false
+          if-no-files-found: error
