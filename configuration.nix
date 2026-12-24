@@ -22,7 +22,7 @@ in
   console.keyMap = "gb";
 
   environment.systemPackages = with pkgs; [
-    intellij-idea-oss
+    intellij-idea
     lon
     nixfmt
     nix-init
