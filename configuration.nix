@@ -42,19 +42,7 @@ in
     settings.auto-optimise-store = true;
   };
 
-  nixpkgs = {
-    config.allowUnfree = true;
-
-    overlays = [
-      (final: prev: {
-        inherit (prev.lixPackageSets.stable)
-          nix-direnv
-          nix-init
-          nixpkgs-review
-          ;
-      })
-    ];
-  };
+  nixpkgs.config.allowUnfree = true;
 
   programs = {
     direnv.enable = true;
