@@ -10,7 +10,10 @@
   #  ./hardware-configuration.nix
   #];
 
-  boot.loader.systemd-boot.enable = true;
+  boot = {
+    loader.systemd-boot.enable = true;
+    supportedFilesystems.zfs = lib.mkForce false;
+  };
 
   console.keyMap = "gb";
 
