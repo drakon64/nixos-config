@@ -10,10 +10,7 @@
   #  ./hardware-configuration.nix
   #];
 
-  boot.loader = {
-    efi.canTouchEfiVariables = true;
-    systemd-boot.enable = true;
-  };
+  boot.loader.systemd-boot.enable = true;
 
   console.keyMap = "gb";
 
