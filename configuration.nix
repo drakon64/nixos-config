@@ -5,10 +5,14 @@
   ...
 }:
 
+let
+  lon = import ./lon.nix;
+in
 {
-  #imports = [
-  #  ./hardware-configuration.nix
-  #];
+  imports = [
+    #./hardware-configuration.nix
+    (import lon.hjem { }).nixosModules.default
+  ];
 
   boot = {
     loader.systemd-boot.enable = true;
@@ -33,6 +37,7 @@
   networking.hostName = "Evie";
 
   nix = {
+    channel.enable = false;
     package = pkgs.lixPackageSets.stable.lix;
     settings.auto-optimise-store = true;
   };
