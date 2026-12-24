@@ -13,8 +13,8 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v7
 
-      - name: Quick Install Lix
-        uses: canidae-solutions/lix-quick-install-action@v5
+      - name: Lix GHA Installer Action
+        uses: samueldr/lix-gha-installer-action@v2026-06-15
 
       - name: Magic Nix Cache
         uses: DeterminateSystems/magic-nix-cache-action@v15
