@@ -11,6 +11,16 @@
       "url": "https://github.com/feel-co/hjem/archive/30de372598c69d4e9e60d8dc475b94ade5374f6d.tar.gz",
       "hash": "sha256-olKRa9I/qbBn7Al2xLxLUNc4Bv+vYikOXwHlxkswUTw="
     },
+    "xivlauncher-rb": {
+      "type": "GitHub",
+      "fetchType": "tarball",
+      "owner": "drakon64",
+      "repo": "nixos-xivlauncher-rb",
+      "branch": "main",
+      "revision": "2b96db7af132470357cecb6aaf450d47574f1c61",
+      "url": "https://github.com/drakon64/nixos-xivlauncher-rb/archive/2b96db7af132470357cecb6aaf450d47574f1c61.tar.gz",
+      "hash": "sha256-VnNMy43yUsdgDZmqPDQH3iL0aECyYvqsI+jXvY3neKc="
+    },
     "nixpkgs": {
       "type": "GitHub",
       "fetchType": "tarball",

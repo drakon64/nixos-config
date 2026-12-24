@@ -25,7 +25,12 @@ in
     lon
     nixfmt
     nix-init
-    xivlauncher
+
+    (pkgs.callPackage lon.xivlauncher-rb { }).override
+    {
+      useGameMode = true;
+      nvngxPath = "${config.hardware.nvidia.package}/lib/nvidia/wine";
+    }
   ];
 
   hardware.nvidia.open = true;
