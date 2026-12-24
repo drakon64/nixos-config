@@ -26,7 +26,7 @@ in
     nixfmt
     nix-init
 
-    (pkgs.callPackage lon.xivlauncher-rb { }).override
+    (pkgs.callPackage lock.xivlauncher-rb { }).override
     {
       useGameMode = true;
       nvngxPath = "${config.hardware.nvidia.package}/lib/nvidia/wine";
