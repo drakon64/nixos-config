@@ -17,7 +17,14 @@
 
   console.keyMap = "gb";
 
-  environment.systemPackages = with pkgs; [ xivlauncher ];
+  environment.systemPackages = with pkgs; [
+    intellij-idea-oss
+    lon
+    nixfmt
+    nix-init
+    rider
+    xivlauncher
+  ];
 
   hardware.nvidia.open = true;
 
@@ -30,11 +37,33 @@
     settings.auto-optimise-store = true;
   };
 
-  nixpkgs.config.allowUnfree = true;
+  nixpkgs = {
+    config.allowUnfree = true;
+
+    overlays = [
+      (final: prev: {
+        inherit (prev.lixPackageSets.stable)
+          nix-direnv
+          nix-init
+          nixpkgs-review
+          ;
+      })
+    ];
+  };
 
   programs = {
+    direnv.enable = true;
     firefox.enable = true;
     fish.enable = true;
+
+    nh = {
+      enable = true;
+
+      clean = {
+        enable = true;
+        extraArgs = "--no-direnv";
+      };
+    };
 
     steam = {
       enable = true;
