@@ -21,17 +21,16 @@ jobs:
       - name: Magic Nix Cache
         uses: DeterminateSystems/magic-nix-cache-action@v15
 
-      - run: nix-build
-
       - run: |
-          ISO_FILE=(result/iso/*.iso)
-          echo ISO_FILE=$ISO_FILE >> $GITHUB_ENV
-          echo ISO_NAME=$(echo "$ISO_FILE" | sed -e 's/result\/iso\///' -e 's/.iso$//') >> $GITHUB_ENV
+          nix-build
+          IMG_FILE=(result/*.img)
+          echo IMG_FILE=$IMG_FILE >> $GITHUB_ENV
+          echo IMG_NAME=$(echo "$IMG_FILE" | sed -e 's/result\///' -e 's/.img$//') >> $GITHUB_ENV
 
       - name: Upload a Build Artifact
         uses: actions/upload-artifact@v7
         with:
-          path: ${{ env.ISO_FILE }}
-          name: ${{ env.ISO_NAME }}
+          path: ${{ env.IMG_FILE }}
+          name: ${{ env.IMG_NAME }}
           archive: false
           if-no-files-found: error
