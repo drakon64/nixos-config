@@ -26,7 +26,6 @@ in
     lon
     nixfmt
     nix-init
-    rider
     xivlauncher
   ];
 
