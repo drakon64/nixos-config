@@ -6,12 +6,12 @@
 }:
 
 let
-  lon = import ./lon.nix;
+  lock = import ./lon.nix;
 in
 {
   imports = [
     #./hardware-configuration.nix
-    (import lon.hjem { }).nixosModules.default
+    (import lock.hjem { }).nixosModules.default
   ];
 
   boot = {
