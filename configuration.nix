@@ -17,7 +17,7 @@
 
   console.keyMap = "gb";
 
-  environment.systemPackages = with pkgs; [ ];
+  environment.systemPackages = with pkgs; [ xivlauncher ];
 
   hardware.nvidia.open = true;
 
