@@ -1,6 +1,7 @@
-let
-  pkgs = import (import ./lon.nix).nixpkgs { };
-in
+{
+  pkgs ? import (import ./lon.nix).nixpkgs { },
+}:
+
 pkgs.mkShellNoCC {
   packages = with pkgs; [
     lon
