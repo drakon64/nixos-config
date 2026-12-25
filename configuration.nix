@@ -11,7 +11,7 @@ in
 {
   imports = [
     #./hardware-configuration.nix
-    (import lock.hjem { }).nixosModules.default
+    (import lock.hjem { inherit pkgs; }).nixosModules.default
   ];
 
   boot = {
@@ -62,7 +62,6 @@ in
 
     steam = {
       enable = true;
-      localNetworkGameTransfers.openFirewall = true;
       remotePlay.openFirewall = true;
     };
 
