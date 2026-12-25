@@ -11,16 +11,6 @@
       "url": "https://github.com/feel-co/hjem/archive/30de372598c69d4e9e60d8dc475b94ade5374f6d.tar.gz",
       "hash": "sha256-olKRa9I/qbBn7Al2xLxLUNc4Bv+vYikOXwHlxkswUTw="
     },
-    "xivlauncher-rb": {
-      "type": "GitHub",
-      "fetchType": "tarball",
-      "owner": "drakon64",
-      "repo": "nixos-xivlauncher-rb",
-      "branch": "main",
-      "revision": "2b96db7af132470357cecb6aaf450d47574f1c61",
-      "url": "https://github.com/drakon64/nixos-xivlauncher-rb/archive/2b96db7af132470357cecb6aaf450d47574f1c61.tar.gz",
-      "hash": "sha256-VnNMy43yUsdgDZmqPDQH3iL0aECyYvqsI+jXvY3neKc="
-    },
     "nixpkgs": {
       "type": "GitHub",
       "fetchType": "tarball",
@@ -30,6 +20,16 @@
       "revision": "a70507a5bf7d2cf17e49402ec3da4471a4d2867d",
       "url": "https://github.com/NixOS/nixpkgs/archive/a70507a5bf7d2cf17e49402ec3da4471a4d2867d.tar.gz",
       "hash": "sha256-87L3IbZXHiTMm++tTFFuX8MmiGxnsxYRj16TOZ4z6iw="
+    },
+    "xivlauncher-rb": {
+      "type": "GitHub",
+      "fetchType": "tarball",
+      "owner": "drakon64",
+      "repo": "nixos-xivlauncher-rb",
+      "branch": "main",
+      "revision": "45abd65f25953c7e8f450816c8f8eecb0eaa8b31",
+      "url": "https://github.com/drakon64/nixos-xivlauncher-rb/archive/45abd65f25953c7e8f450816c8f8eecb0eaa8b31.tar.gz",
+      "hash": "sha256-f3h+Jmov249CUpL+hwA1htTwSif6iWXcUIzlzGOXib8="
     }
   }
 }
